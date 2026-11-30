@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Familien Torps julekalender</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M50 4 L60 40 L96 50 L60 60 L50 96 L40 60 L4 50 L40 40 Z' fill='%23F4E6B8'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+  <div class="nordlys" aria-hidden="true"><span></span><span></span><span></span></div>
+  <canvas id="sno" aria-hidden="true"></canvas>
+
+  <header class="topp">
+    <svg class="stjerne" viewBox="0 0 60 60" aria-hidden="true">
+      <path d="M30 2 L34 26 L58 30 L34 34 L30 58 L26 34 L2 30 L26 26 Z" fill="#F4E6B8"/>
+      <circle cx="30" cy="30" r="4" fill="#fff"/>
+    </svg>
+    <h1>Familien Torps <em>julekalender</em></h1>
+    <section class="slik" aria-labelledby="slik-tittel">
+      <h2 id="slik-tittel">Slik fungerer det</h2>
+      <ol>
+        <li>Hver dag i desember kan du åpne en ny luke.</li>
+        <li>Bak luka finner du et hint.</li>
+        <li>Svaret er alltid en by eller et sted i Norge.</li>
+        <li>Send gjetningen din i gruppechatten for å få vite om den er riktig.</li>
+      </ol>
+    </section>
+  </header>
+
+  <main>
+    <form class="las" id="las" hidden>
+      <label for="passord">Skriv inn passordet for å åpne kalenderen</label>
+      <div class="las-rad">
+        <input id="passord" type="password" autocomplete="current-password" required>
+        <button type="submit">Åpne</button>
+      </div>
+      <p class="las-feil" id="las-feil" role="alert"></p>
+    </form>
+    <ol class="kalender" id="kalender" aria-label="Luker" hidden></ol>
+  </main>
+
+  <p class="beskjed" id="beskjed" role="status" aria-live="polite"></p>
+
+  <dialog class="visning" id="visning" aria-labelledby="visning-tittel">
+    <div class="kort">
+      <figure class="foto-ramme">
+        <div class="foto" id="visning-foto"></div>
+        <figcaption class="over">
+          <h2 id="visning-tittel"></h2>
+          <p id="visning-gate"></p>
+        </figcaption>
+      </figure>
+      <div class="svar" id="visning-svar"></div>
+    </div>
+    <button class="lukk" id="lukk" aria-label="Lukk">×</button>
+  </dialog>
+
+  <script src="app.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# Private filer – lastes aldri opp. Bare den krypterte versjonen publiseres.
+bilder/
+data.js
+forhandsvisning.html
+.claude/
+.DS_Store
