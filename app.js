@@ -141,7 +141,7 @@
       boks.innerHTML = `<span class="svar-etikett">Svaret var</span><strong></strong>`;
       boks.querySelector("strong").textContent = svar;
     } else {
-      boks.innerHTML = `<span class="svar-etikett">Hvilket sted er det?</span><span class="svar-hint">Send svaret i gruppechatten. Svaret kommer her i morgen.</span>`;
+      boks.innerHTML = `<span class="svar-etikett">Hvilket sted er det?</span><span class="svar-hint">Send en melding til Andreas med gjetningen din. Svaret kommer her i morgen.</span>`;
     }
     visning.showModal();
   }
